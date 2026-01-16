@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Geek Squad Studio builds web and mobile solutions that solve real business problems. We design and develop websites, web applications, and mobile apps.">
+  <title>Geek Squad Studio | Web & Mobile Development</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="container nav__container">
+      <a href="#" class="nav__logo">
+        <img src="assets/Geek Squad LogoIcon.png" alt="Geek Squad Studio" class="nav__logo-img">
+        <span>Geek Squad</span>
+      </a>
+
+      <button class="nav__toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav__links">
+        <li><a href="#services" class="nav__link">Services</a></li>
+        <li><a href="#why-us" class="nav__link">Why Us</a></li>
+        <li><a href="#experience" class="nav__link">Experience</a></li>
+        <li class="nav__cta">
+          <a href="#contact" class="btn btn--primary">Get Started</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <!-- Background elements -->
+    <div class="hero__gradient"></div>
+    <div class="hero__orb hero__orb--1"></div>
+    <div class="hero__orb hero__orb--2"></div>
+    <div class="hero__grid"></div>
+
+    <div class="container">
+      <div class="hero__content">
+        <div class="hero__badge fade-in">
+          <span class="hero__badge-dot"></span>
+          Software Studio
+        </div>
+
+        <h1 class="hero__title fade-in fade-in-delay-1">
+          We build <span class="hero__title-highlight">web & mobile</span> solutions that solve real problems.
+        </h1>
+
+        <p class="hero__subtitle fade-in fade-in-delay-2">
+          Websites, web applications, and mobile apps for internal teams, local businesses, and SMEs. Premium quality, fair pricing.
+        </p>
+
+        <div class="hero__cta fade-in fade-in-delay-3">
+          <a href="#contact" class="btn btn--primary">
+            Start a Project
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+          <a href="#services" class="btn btn--ghost">
+            Learn more
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__label">What we do</span>
+        <h2 class="section__title">Services</h2>
+        <p class="section__description">
+          End-to-end solutions from concept to deployment, tailored to your needs.
+        </p>
+      </div>
+
+      <div class="services__grid">
+        <div class="service-card reveal">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+              <line x1="12" y1="18" x2="12.01" y2="18"></line>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Web & Mobile Development</h3>
+          <p class="service-card__description">
+            Custom websites, progressive web apps, and native mobile applications built with modern technologies.
+          </p>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+              <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+              <path d="M2 2l7.586 7.586"></path>
+              <circle cx="11" cy="11" r="2"></circle>
+            </svg>
+          </div>
+          <h3 class="service-card__title">UI/UX & Branding</h3>
+          <p class="service-card__description">
+            User-centered design that creates intuitive interfaces and memorable brand experiences.
+          </p>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+              <polyline points="2 17 12 22 22 17"></polyline>
+              <polyline points="2 12 12 17 22 12"></polyline>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Consulting & System Design</h3>
+          <p class="service-card__description">
+            Technical architecture and strategic consulting to help you make informed technology decisions.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container"><div class="section__divider"></div></div>
+
+  <!-- Why Choose Us Section -->
+  <section class="section" id="why-us">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__label">Our advantage</span>
+        <h2 class="section__title">Why Choose Us</h2>
+        <p class="section__description">
+          We combine technical expertise with a commitment to delivering real value.
+        </p>
+      </div>
+
+      <div class="why__grid">
+        <div class="why-card reveal">
+          <span class="why-card__number">01</span>
+          <div class="why-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+            </svg>
+          </div>
+          <h3 class="why-card__title">Speed, Quality & Fair Pricing</h3>
+          <p class="why-card__description">
+            We deliver projects on time without compromising on quality, all while maintaining transparent and competitive pricing.
+          </p>
+        </div>
+
+        <div class="why-card reveal">
+          <span class="why-card__number">02</span>
+          <div class="why-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </div>
+          <h3 class="why-card__title">Complex & Enterprise Experience</h3>
+          <p class="why-card__description">
+            Hands-on experience building complex systems, including government-level applications with strict security requirements.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="experience__content reveal">
+        <span class="section__label">Track record</span>
+        <h2 class="section__title">Proven Experience</h2>
+        <p class="experience__quote">
+          We've delivered multiple complex projects across various industries, including government-level systems that demand the highest standards.
+        </p>
+
+        <div class="experience__stats">
+          <div class="stat">
+            <span class="stat__number">10+</span>
+            <span class="stat__label">Projects</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number">5+</span>
+            <span class="stat__label">Years</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number">100%</span>
+            <span class="stat__label">Satisfaction</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Who We Serve Section -->
+  <section class="section" id="serve">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__label">Our clients</span>
+        <h2 class="section__title">Who We Serve</h2>
+        <p class="section__description">
+          We partner with organizations of all sizes to bring their digital vision to life.
+        </p>
+      </div>
+
+      <div class="serve__grid">
+        <div class="serve-card reveal">
+          <div class="serve-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+          </div>
+          <h3 class="serve-card__title">Internal Teams</h3>
+          <p class="serve-card__description">
+            Custom tools and applications that streamline workflows and boost productivity.
+          </p>
+        </div>
+
+        <div class="serve-card reveal">
+          <div class="serve-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+              <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg>
+          </div>
+          <h3 class="serve-card__title">Local Businesses</h3>
+          <p class="serve-card__description">
+            Professional websites and apps that establish your digital presence and attract customers.
+          </p>
+        </div>
+
+        <div class="serve-card reveal">
+          <div class="serve-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <line x1="12" y1="1" x2="12" y2="23"></line>
+              <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+            </svg>
+          </div>
+          <h3 class="serve-card__title">SMEs</h3>
+          <p class="serve-card__description">
+            Scalable solutions that grow with your business, from MVPs to enterprise-grade systems.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container"><div class="section__divider"></div></div>
+
+  <!-- Contact Section -->
+  <section class="section contact" id="contact">
+    <div class="contact__gradient"></div>
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__label">Get started</span>
+        <h2 class="section__title">Start Your Project</h2>
+        <p class="section__description">
+          Ready to bring your project to life? Let's talk.
+        </p>
+      </div>
+
+      <div class="contact__container">
+        <form class="contact-form reveal" action="#" method="POST">
+          <div class="form__group">
+            <label for="name" class="form__label">Name</label>
+            <input type="text" id="name" name="name" class="form__input" placeholder="Your name" required>
+          </div>
+
+          <div class="form__group">
+            <label for="email" class="form__label">Email</label>
+            <input type="email" id="email" name="email" class="form__input" placeholder="you@example.com" required>
+          </div>
+
+          <div class="form__group">
+            <label for="company" class="form__label form__label--optional">Company</label>
+            <input type="text" id="company" name="company" class="form__input" placeholder="Your company">
+          </div>
+
+          <div class="form__group">
+            <label for="message" class="form__label">Project Description</label>
+            <textarea id="message" name="message" class="form__textarea" placeholder="Tell us about your project..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary form__submit">
+            Send Message
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__container">
+      <p class="footer__copyright">
+        &copy; 2026 Geek Squad Studio. All rights reserved.
+      </p>
+      <div class="footer__links">
+        <a href="#" class="footer__link">Privacy</a>
+        <a href="#" class="footer__link">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    // Mobile navigation toggle
+    const navToggle = document.querySelector('.nav__toggle');
+    const navLinks = document.querySelector('.nav__links');
+
+    navToggle.addEventListener('click', () => {
+      const isExpanded = navToggle.getAttribute('aria-expanded') === 'true';
+      navToggle.setAttribute('aria-expanded', !isExpanded);
+      navLinks.classList.toggle('active');
+    });
+
+    // Close mobile nav when clicking a link
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navToggle.setAttribute('aria-expanded', 'false');
+        navLinks.classList.remove('active');
+      });
+    });
+
+    // Scroll reveal animation
+    const revealElements = document.querySelectorAll('.reveal');
+
+    const revealOnScroll = () => {
+      const windowHeight = window.innerHeight;
+
+      revealElements.forEach(el => {
+        const elementTop = el.getBoundingClientRect().top;
+        const revealPoint = 120;
+
+        if (elementTop < windowHeight - revealPoint) {
+          el.classList.add('visible');
+        }
+      });
+    };
+
+    window.addEventListener('scroll', revealOnScroll);
+    window.addEventListener('load', revealOnScroll);
+  </script>
+</body>
+</html>
