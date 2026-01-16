@@ -190,15 +190,15 @@
 
         <div class="experience__stats">
           <div class="stat">
-            <span class="stat__number">10+</span>
+            <span class="stat__number" data-target="10" data-suffix="+">0</span>
             <span class="stat__label">Projects</span>
           </div>
           <div class="stat">
-            <span class="stat__number">5+</span>
+            <span class="stat__number" data-target="5" data-suffix="+">0</span>
             <span class="stat__label">Years</span>
           </div>
           <div class="stat">
-            <span class="stat__number">100%</span>
+            <span class="stat__number" data-target="100" data-suffix="%">0</span>
             <span class="stat__label">Satisfaction</span>
           </div>
         </div>
@@ -360,6 +360,53 @@
 
     window.addEventListener('scroll', revealOnScroll);
     window.addEventListener('load', revealOnScroll);
+
+    // Counter animation
+    const animateCounter = (element) => {
+      const target = parseInt(element.getAttribute('data-target'));
+      const suffix = element.getAttribute('data-suffix') || '';
+      const duration = 2000; // 2 seconds
+      const frameDuration = 1000 / 60; // 60fps
+      const totalFrames = Math.round(duration / frameDuration);
+
+      // Easing function for smooth animation
+      const easeOutQuart = (t) => 1 - Math.pow(1 - t, 4);
+
+      let frame = 0;
+      const counter = setInterval(() => {
+        frame++;
+        const progress = easeOutQuart(frame / totalFrames);
+        const currentValue = Math.round(target * progress);
+
+        element.textContent = currentValue + suffix;
+
+        if (frame === totalFrames) {
+          clearInterval(counter);
+          element.textContent = target + suffix;
+        }
+      }, frameDuration);
+    };
+
+    // Intersection Observer for stats
+    const statsObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const statNumbers = entry.target.querySelectorAll('.stat__number');
+          statNumbers.forEach((stat, index) => {
+            // Stagger the animations
+            setTimeout(() => {
+              animateCounter(stat);
+            }, index * 200);
+          });
+          statsObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.5 });
+
+    const statsSection = document.querySelector('.experience__stats');
+    if (statsSection) {
+      statsObserver.observe(statsSection);
+    }
   </script>
 </body>
 </html>
